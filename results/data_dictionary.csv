@@ -1,0 +1,69 @@
+Dataset,Column,Loaded_Type,Description,Missing_Values,Unique_Values,Used_in_Warehouse
+patients,ID,string,Unique identifier in patients,0,1163,True
+patients,BIRTHDATE,string,Patient date of birth,0,987,True
+patients,DEATHDATE,string,"Patient date of death, if applicable",1000,163,True
+patients,SSN,string,See official Synthea documentation,0,1163,False
+patients,DRIVERS,string,See official Synthea documentation,215,941,False
+patients,PASSPORT,string,See official Synthea documentation,276,887,False
+patients,PREFIX,string,See official Synthea documentation,245,3,False
+patients,FIRST,string,See official Synthea documentation,0,1002,False
+patients,LAST,string,See official Synthea documentation,0,477,False
+patients,SUFFIX,string,See official Synthea documentation,1147,3,False
+patients,MAIDEN,string,See official Synthea documentation,832,248,False
+patients,MARITAL,string,See official Synthea documentation,384,2,False
+patients,RACE,string,Recorded patient race,0,6,True
+patients,ETHNICITY,string,Recorded patient ethnicity,0,2,True
+patients,GENDER,string,Recorded patient gender,0,2,True
+patients,BIRTHPLACE,string,See official Synthea documentation,0,317,False
+patients,ADDRESS,string,See official Synthea documentation,0,1163,False
+patients,CITY,string,See official Synthea documentation,0,256,False
+patients,STATE,string,See official Synthea documentation,0,1,False
+patients,COUNTY,string,See official Synthea documentation,0,13,False
+patients,ZIP,string,See official Synthea documentation,545,223,False
+patients,LAT,string,See official Synthea documentation,0,1163,False
+patients,LON,string,See official Synthea documentation,0,1163,False
+patients,HEALTHCARE_EXPENSES,string,See official Synthea documentation,0,1163,False
+patients,HEALTHCARE_COVERAGE,string,See official Synthea documentation,0,1036,False
+conditions,START,string,Event start date or time,0,12995,True
+conditions,STOP,string,Event end date or time,8169,11508,False
+conditions,PATIENT,string,Unique reference to a patient,0,1147,True
+conditions,ENCOUNTER,string,Reference to a healthcare encounter,0,26904,True
+conditions,CODE,string,Standard clinical or encounter code,0,202,True
+conditions,DESCRIPTION,string,Description of the recorded item,0,204,True
+medications,START,string,Event start date or time,0,25749,True
+medications,STOP,string,Event end date or time,2713,23895,False
+medications,PATIENT,string,Unique reference to a patient,0,1117,True
+medications,PAYER,string,See official Synthea documentation,0,10,False
+medications,ENCOUNTER,string,Reference to a healthcare encounter,0,26871,True
+medications,CODE,string,Standard clinical or encounter code,0,170,True
+medications,DESCRIPTION,string,Description of the recorded item,0,176,True
+medications,BASE_COST,string,See official Synthea documentation,0,19184,False
+medications,PAYER_COVERAGE,string,See official Synthea documentation,0,5911,False
+medications,DISPENSES,string,See official Synthea documentation,0,430,False
+medications,TOTALCOST,string,See official Synthea documentation,0,22852,False
+medications,REASONCODE,string,Code for the documented reason,15471,45,True
+medications,REASONDESCRIPTION,string,Description of the documented reason,15471,45,True
+encounters,ID,string,Unique identifier in encounters,0,61459,True
+encounters,START,string,Event start date or time,0,58419,True
+encounters,STOP,string,Event end date or time,0,58805,True
+encounters,PATIENT,string,Unique reference to a patient,0,1163,True
+encounters,ORGANIZATION,string,See official Synthea documentation,0,1122,False
+encounters,PROVIDER,string,See official Synthea documentation,0,1123,False
+encounters,PAYER,string,See official Synthea documentation,0,10,False
+encounters,ENCOUNTERCLASS,string,Type of healthcare encounter,0,6,True
+encounters,CODE,string,Standard clinical or encounter code,0,50,False
+encounters,DESCRIPTION,string,Description of the recorded item,0,59,True
+encounters,BASE_ENCOUNTER_COST,string,See official Synthea documentation,0,2,False
+encounters,TOTAL_CLAIM_COST,string,See official Synthea documentation,0,25582,False
+encounters,PAYER_COVERAGE,string,See official Synthea documentation,0,7580,False
+encounters,REASONCODE,string,Code for the documented reason,45502,104,False
+encounters,REASONDESCRIPTION,string,Description of the documented reason,45502,104,False
+procedures,START,string,Event start date or time,0,64956,True
+procedures,STOP,string,Event end date or time,0,70885,False
+procedures,PATIENT,string,Unique reference to a patient,0,1162,True
+procedures,ENCOUNTER,string,Reference to a healthcare encounter,0,25854,True
+procedures,CODE,string,Standard clinical or encounter code,0,170,True
+procedures,DESCRIPTION,string,Description of the recorded item,0,178,True
+procedures,BASE_COST,string,See official Synthea documentation,0,31029,False
+procedures,REASONCODE,string,Code for the documented reason,63226,48,True
+procedures,REASONDESCRIPTION,string,Description of the documented reason,63226,48,True

@@ -1,0 +1,11 @@
+Dataset,Column,Invalid_Dates
+patients,BIRTHDATE,0
+patients,DEATHDATE,0
+conditions,START,0
+conditions,STOP,0
+medications,START,0
+medications,STOP,0
+encounters,START,0
+encounters,STOP,0
+procedures,START,0
+procedures,STOP,0

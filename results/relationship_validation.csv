@@ -1,0 +1,8 @@
+Dataset,Foreign_Key,Missing_References,Invalid_References
+conditions,PATIENT,0,0
+conditions,ENCOUNTER,0,0
+medications,PATIENT,0,0
+medications,ENCOUNTER,0,0
+encounters,PATIENT,0,0
+procedures,PATIENT,0,0
+procedures,ENCOUNTER,0,0

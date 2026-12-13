@@ -1,0 +1,6 @@
+Dataset,Rows,Columns,Missing Values,Duplicate Rows
+patients,1163,25,4644,0
+conditions,38094,6,8169,0
+medications,56430,13,33655,0
+encounters,61459,15,91004,0
+procedures,83823,9,126452,0

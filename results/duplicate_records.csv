@@ -1,0 +1,6 @@
+Dataset,Total_Records,Duplicate_Records
+patients,1163,0
+conditions,38094,0
+medications,56430,0
+encounters,61459,0
+procedures,83823,0
