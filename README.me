@@ -1,1 +1,166 @@
 
+Project Overview
+Healthcare records contain valuable information about medical conditions, treatments, and patient encounters. However, discovering meaningful relationships across separate data sources can be challenging.
+
+This project integrates synthetic healthcare records into a PostgreSQL data warehouse and uses association rule mining to investigate frequently co-occurring clinical items. The proposed mining approach compares Apriori, FP-Growth, and ECLAT using a consistent experimental setup.
+Objectives
+- Explore healthcare records and assess their quality.
+- Design and implement a star-schema data warehouse.
+- Develop an Extract, Transform, Load (ETL) pipeline to integrate clinical data.
+- Discover associations between medical conditions, medications, and procedures.
+- Compare three frequent itemset mining algorithms and evaluate their efficiency.
+- Communicate findings through visualizations and research documentation.
+Dataset
+The project uses Synthea Synthetic Patient Records, a publicly available collection of simulated healthcare records. The initial dataset is the 1K sample in CSV format.
+File	Description
+patients.csv	Patient demographics and identifiers
+conditions.csv	Recorded medical conditions and diagnoses
+medications.csv	Medication records
+encounters.csv	Healthcare visits and encounter details
+procedures.csv	Recorded clinical procedures
+
+
+The files are connected using patient and encounter identifiers. See the Synthea CSV Data Dictionary for field definitions.
+Project Architecture
+```mermaid
+flowchart TD
+    A[Healthcare CSV Files] --> B[Exploratory Data Analysis]
+    B --> C[Data Quality Assessment]
+    C --> D[ETL Pipeline]
+    D --> E[(PostgreSQL Data Warehouse)]
+    E --> F[Transaction Preparation]
+    F --> G[Apriori]
+    F --> H[FP-Growth]
+    F --> I[ECLAT]
+    G --> J[Association Rules and Evaluation]
+    H --> J
+    I --> J
+    E -.-> K[Optional Power BI Dashboard]
+```
+Data Warehouse Design
+The warehouse follows a star schema with four dimension tables and one central fact table.
+```mermaid
+erDiagram
+    dim_patient ||--o{ fact_clinical_event : patient
+    dim_clinical_item ||--o{ fact_clinical_event : clinical_item
+    dim_date ||--o{ fact_clinical_event : event_date
+    dim_encounter ||--o{ fact_clinical_event : encounter
+
+    dim_patient {
+        int patient_key PK
+        string patient_id UK
+        date birth_date
+        date death_date
+        string gender
+    }
+    dim_clinical_item {
+        int item_key PK
+        string item_type
+        string code_system
+        string code
+        string description
+    }
+    dim_date {
+        int date_key PK
+        date full_date
+        int day
+        int month
+        int year
+    }
+    dim_encounter {
+        int encounter_key PK
+        string encounter_id UK
+        string encounter_class
+    }
+    fact_clinical_event {
+        bigint event_key PK
+        int patient_key FK
+        int item_key FK
+        int date_key FK
+        int encounter_key FK
+        int event_count
+        string source_file
+        int source_row
+    }
+```
+Fact table grain: One row represents one recorded condition, medication, or procedure event associated with a patient.
+
+The diagram highlights the main attributes and relationships. The full SQL schema defines additional attributes, constraints, and indexes.
+Data Exploration and Quality Assessment
+The data preparation stage covers:
+- Dataset dimensions, column types, and unique patient counts.
+- Missing values, duplicate records, and identifier validation.
+- Patient and encounter reference checks.
+- Date validation and a data dictionary.
+- Visualizations of gender distribution, commonly recorded conditions, medications, procedures, and encounter types.
+Raw files are preserved for reproducibility. Data cleaning and warehouse loading are handled by the ETL stage.
+Association Rule Mining
+The proposed analysis represents each patient's recorded clinical history within the selected observation period as a transaction of unique clinical items.
+Algorithm	Approach
+Apriori	Candidate generation and frequent itemset pruning
+FP-Growth	Frequent pattern discovery using an FP-tree
+ECLAT	Frequent itemset discovery using transaction-ID intersections
+
+
+The algorithms will be evaluated using the same input data and thresholds. Association quality will be assessed using support, confidence, and lift, while algorithm efficiency will be compared using execution time, memory usage, and the number of discovered itemsets and rules. Results will also be discussed in relation to published research.
+Technology Stack
+Technology	Purpose
+Python	Data analysis, ETL, and mining
+Pandas and NumPy	Data manipulation and processing
+Matplotlib and Seaborn	Exploratory visualizations
+Jupyter Notebook	Reproducible analysis
+PostgreSQL	Data warehouse implementation
+pgAdmin 4	Database administration and SQL execution
+mlxtend	Apriori, FP-Growth, and association rule generation (planned)
+Power BI	Optional interactive reporting
+
+
+Repository Structure
+The initial project structure and planned output locations are organized as follows:
+Healthcare-Data-Mining/
+|-- data/
+|   |-- raw/                         # Original Synthea CSV files
+|   `-- processed/                   # Transformed data and transactions
+|-- notebooks/
+|   `-- 01_data_exploration.ipynb     # EDA and quality assessment
+|-- sql/
+|   |-- 01_create_warehouse.sql      # PostgreSQL warehouse schema
+|   |-- 02_validate_schema.sql       # Schema and relationship checks
+|   `-- 03_olap_analysis.sql         # Optional analytical queries
+|-- src/                             # ETL and mining implementations
+|-- results/                         # Analysis reports, charts, and experiments
+|-- reports/                         # ERD and research documentation
+|-- setup_project.py                 # Project folders and dataset setup
+|-- requirements.txt
+`-- README.md
+Getting Started
+1. Prerequisites
+Install Python, PostgreSQL and pgAdmin, and a notebook environment such as VS Code with Jupyter.
+2. Prepare the data
+Download the 1K Sample Synthetic Patient Records (CSV) from the Synthea downloads page. Place the five required CSV files in data/raw/, or run setup_project.py to select the downloaded ZIP and extract the required files.
+3. Install dependencies
+From the repository root:
+python -m pip install -r requirements.txt
+For the initial data exploration stage, the main dependencies are pandas, numpy, matplotlib, seaborn, jupyter, and ipykernel.
+4. Explore the dataset
+Open notebooks/01_data_exploration.ipynb, select the Python kernel, and run the notebook cells in order. Generated summaries and charts should be saved in results/.
+5. Create the data warehouse
+1. Open pgAdmin 4 and connect to your local PostgreSQL server.
+2. Create a database named healthcare_dwh.
+3. Open the Query Tool for healthcare_dwh and execute sql/01_create_warehouse.sql on a fresh database.
+4. Execute the queries in sql/02_validate_schema.sql to verify the five tables and four foreign key relationships.
+5. Once the ETL implementation is available, run it to populate the dimensions and fact table.
+Use your own local database credentials. Do not commit passwords or connection secrets to GitHub.
+Team Responsibilities
+Member	Technical Contribution
+Member 1	Dataset preparation, EDA, data quality assessment, data dictionary, star schema design, and PostgreSQL schema implementation
+Member 2	ETL pipeline, data transformation, warehouse loading, and data integrity validation
+Member 3	Transaction preparation, Apriori, FP-Growth, and association rule generation
+Member 4	ECLAT, benchmarking, algorithm comparison, and evaluation
+
+
+All four members contribute to the research paper, presentation, integration, and testing.
+Project Status
+The project is in development. The initial focus is data exploration and warehouse design, followed by ETL, association rule mining, and comparative evaluation. Experimental results will be added after the complete pipeline has been executed and verified.
+Limitations
+Synthea records are synthetic: both patient identities and their individual medical histories are generated. The discovered associations reflect patterns in simulated data and do not establish clinical causality, treatment effectiveness, or diagnostic accuracy in real patients. This project is intended for educational and research purposes, not clinical decision-making.
