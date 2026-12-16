@@ -1,0 +1,17 @@
+min_support,min_confidence,apriori_itemsets,fpgrowth_itemsets,apriori_rules,fpgrowth_rules,itemsets_match,rules_match
+0.1,0.5,16,16,15,15,True,True
+0.1,0.6,16,16,14,14,True,True
+0.1,0.7,16,16,13,13,True,True
+0.1,0.8,16,16,8,8,True,True
+0.05,0.5,78,78,202,202,True,True
+0.05,0.6,78,78,162,162,True,True
+0.05,0.7,78,78,101,101,True,True
+0.05,0.8,78,78,78,78,True,True
+0.02,0.5,434,434,1679,1679,True,True
+0.02,0.6,434,434,1399,1399,True,True
+0.02,0.7,434,434,964,964,True,True
+0.02,0.8,434,434,731,731,True,True
+0.01,0.5,1376,1376,6901,6901,True,True
+0.01,0.6,1376,1376,5761,5761,True,True
+0.01,0.7,1376,1376,4254,4254,True,True
+0.01,0.8,1376,1376,3290,3290,True,True

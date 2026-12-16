@@ -1,0 +1,25 @@
+antecedents,consequents,antecedents_description,consequents_description,rule_type,support,confidence,lift
+"[""39793""]","[""38693""]",Cisplatin 50 MG Injection,Paclitaxel 100 MG Injection,MEDICATION -> MEDICATION,0.011821528034743997,1.0,81.37400950871633
+"[""38693""]","[""39793""]",Paclitaxel 100 MG Injection,Cisplatin 50 MG Injection,MEDICATION -> MEDICATION,0.011821528034743997,0.9619651347068146,81.37400950871631
+"[""94541""]","[""94542""]",Assessment using Car  Relax  Alone  Forget  Friends  Trouble Screening Test (procedure),Anticipatory guidance (procedure),PROCEDURE -> PROCEDURE,0.010380353282567627,0.7769679300291545,74.84985422740526
+"[""94542""]","[""94541""]",Anticipatory guidance (procedure),Assessment using Car  Relax  Alone  Forget  Friends  Trouble Screening Test (procedure),PROCEDURE -> PROCEDURE,0.010380353282567627,1.0,74.84985422740525
+"[""39793""]","[""95224""]",Cisplatin 50 MG Injection,Combined chemotherapy and radiation therapy (procedure),MEDICATION -> PROCEDURE,0.011821528034743997,1.0,74.4159420289855
+"[""95224""]","[""39793""]",Combined chemotherapy and radiation therapy (procedure),Cisplatin 50 MG Injection,PROCEDURE -> MEDICATION,0.011821528034743997,0.8797101449275362,74.4159420289855
+"[""38693""]","[""95224""]",Paclitaxel 100 MG Injection,Combined chemotherapy and radiation therapy (procedure),MEDICATION -> PROCEDURE,0.011821528034743997,0.9619651347068146,71.58554169824754
+"[""95224""]","[""38693""]",Combined chemotherapy and radiation therapy (procedure),Paclitaxel 100 MG Injection,PROCEDURE -> MEDICATION,0.011821528034743997,0.8797101449275362,71.58554169824754
+"[""46890""]","[""110945""]",1 ML Epoetin Alfa 4000 UNT/ML Injection [Epogen],Renal dialysis (procedure),MEDICATION -> PROCEDURE,0.020994410579001695,0.9990732159406858,47.543477682026314
+"[""110945""]","[""46890""]",Renal dialysis (procedure),1 ML Epoetin Alfa 4000 UNT/ML Injection [Epogen],PROCEDURE -> MEDICATION,0.020994410579001695,0.9990732159406858,47.543477682026314
+"[""38517""]","[""38515""]",Digoxin 0.125 MG Oral Tablet,Warfarin Sodium 5 MG Oral Tablet,MEDICATION -> MEDICATION,0.023565154731532513,1.0,42.43553719008265
+"[""38515""]","[""38517""]",Warfarin Sodium 5 MG Oral Tablet,Digoxin 0.125 MG Oral Tablet,MEDICATION -> MEDICATION,0.023565154731532513,1.0,42.43553719008265
+"[""38516""]","[""38517""]",Verapamil Hydrochloride 40 MG,Digoxin 0.125 MG Oral Tablet,MEDICATION -> MEDICATION,0.023273024714199467,1.0,42.43553719008265
+"[""94541""]","[""94539""]",Assessment using Car  Relax  Alone  Forget  Friends  Trouble Screening Test (procedure),Depression screening using Patient Health Questionnaire Nine Item score (procedure),PROCEDURE -> PROCEDURE,0.010516680623989716,0.7871720116618076,33.02199451209055
+"[""94641""]","[""94642""]",Evaluation of uterine fundal height,Auscultation of the fetal heart,PROCEDURE -> PROCEDURE,0.05291448380625937,1.0,18.898417372101584
+"[""94642""]","[""94641""]",Auscultation of the fetal heart,Evaluation of uterine fundal height,PROCEDURE -> PROCEDURE,0.05291448380625937,1.0,18.898417372101584
+"[""17""]","[""94578""]",Not in labor force (finding),Assessment of health and social care needs (procedure),CONDITION -> PROCEDURE,0.014762303542563344,0.7038068709377902,4.060034985062657
+"[""15""]","[""94578""]",Part-time employment (finding),Assessment of health and social care needs (procedure),CONDITION -> PROCEDURE,0.029583033088593298,0.6261335531739489,3.611962650805837
+"[""38836""]","[""94578""]",Clopidogrel 75 MG Oral Tablet,Assessment of health and social care needs (procedure),MEDICATION -> PROCEDURE,0.013613258807720022,0.6031061259706644,3.4791248455472084
+"[""95494""]","[""13""]",Assessment using Morse Fall Scale (procedure),Full-time employment (finding),PROCEDURE -> CONDITION,0.023409352055621554,0.6518438177874187,2.424500145739268
+"[""94582""]","[""13""]",Depression screening using Patient Health Questionnaire Two-Item score (procedure),Full-time employment (finding),PROCEDURE -> CONDITION,0.08775585720684753,0.6492795389048991,2.414962439996368
+"[""94596""]","[""13""]",Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure),Full-time employment (finding),PROCEDURE -> CONDITION,0.03495822540752137,0.6491862567811935,2.41461548185034
+"[""94592""]","[""13""]",Screening for domestic abuse (procedure),Full-time employment (finding),PROCEDURE -> CONDITION,0.03380918067267805,0.6477611940298508,2.4093150329482613
+"[""94654""]","[""13""]",Screening for drug abuse (procedure),Full-time employment (finding),PROCEDURE -> CONDITION,0.034393440707344146,0.6426491994177583,2.390301227272991

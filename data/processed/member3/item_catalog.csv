@@ -1,0 +1,543 @@
+item_key,item_type,code_system,code,description
+1,CONDITION,SNOMED-CT,10509002,Acute bronchitis (disorder)
+2,CONDITION,SNOMED-CT,283371005,Laceration of forearm
+3,CONDITION,SNOMED-CT,444814009,Viral sinusitis (disorder)
+5,CONDITION,SNOMED-CT,16114001,Fracture of ankle
+6,CONDITION,SNOMED-CT,44465007,Sprain of ankle
+7,CONDITION,SNOMED-CT,160968000,Risk activity involvement (finding)
+9,CONDITION,SNOMED-CT,162864005,Body mass index 30+ - obesity (finding)
+10,CONDITION,SNOMED-CT,59621000,Hypertension
+11,CONDITION,SNOMED-CT,105531004,Housing unsatisfactory (finding)
+12,CONDITION,SNOMED-CT,5251000175109,Received certificate of high school equivalency (finding)
+13,CONDITION,SNOMED-CT,160903007,Full-time employment (finding)
+14,CONDITION,SNOMED-CT,195662009,Acute viral pharyngitis (disorder)
+15,CONDITION,SNOMED-CT,160904001,Part-time employment (finding)
+16,CONDITION,SNOMED-CT,73595000,Stress (finding)
+17,CONDITION,SNOMED-CT,741062008,Not in labor force (finding)
+21,CONDITION,SNOMED-CT,423315002,Limited social contact (finding)
+22,CONDITION,SNOMED-CT,446654005,Refugee (person)
+24,CONDITION,SNOMED-CT,422650009,Social isolation (finding)
+27,CONDITION,SNOMED-CT,80583007,Severe anxiety (panic) (finding
+32,CONDITION,SNOMED-CT,224299000,Received higher education (finding)
+36,CONDITION,SNOMED-CT,424393004,Reports of violence in the environment (finding)
+37,CONDITION,SNOMED-CT,36971009,Sinusitis (disorder)
+38,CONDITION,SNOMED-CT,40055000,Chronic sinusitis (disorder)
+40,CONDITION,SNOMED-CT,72892002,Normal pregnancy
+42,CONDITION,SNOMED-CT,283385000,Laceration of thigh
+56,CONDITION,SNOMED-CT,267036007,Dyspnea (finding)
+57,CONDITION,SNOMED-CT,56018004,Wheezing (finding)
+58,CONDITION,SNOMED-CT,840544004,Suspected COVID-19
+59,CONDITION,SNOMED-CT,840539006,COVID-19
+67,CONDITION,SNOMED-CT,706893006,Victim of intimate partner abuse (finding)
+70,CONDITION,SNOMED-CT,128613002,Seizure disorder
+71,CONDITION,SNOMED-CT,703151001,History of single seizure (situation)
+73,CONDITION,SNOMED-CT,224355006,Served in armed forces (finding)
+84,CONDITION,SNOMED-CT,403190006,First degree burn
+85,CONDITION,SNOMED-CT,44054006,Diabetes
+88,CONDITION,SNOMED-CT,302870006,Hypertriglyceridemia (disorder)
+98,CONDITION,SNOMED-CT,301011002,Escherichia coli urinary tract infection
+99,CONDITION,SNOMED-CT,278860009,Chronic low back pain (finding)
+100,CONDITION,SNOMED-CT,1121000119107,Chronic neck pain (finding)
+106,CONDITION,SNOMED-CT,38822007,Cystitis
+118,CONDITION,SNOMED-CT,73438004,Unemployed (finding)
+128,CONDITION,SNOMED-CT,10939881000119104,Unhealthy alcohol drinking behavior (finding)
+132,CONDITION,SNOMED-CT,19169002,Miscarriage in first trimester
+145,CONDITION,SNOMED-CT,198992004,Antepartum eclampsia
+149,CONDITION,SNOMED-CT,156073000,Fetus with unknown complication
+167,CONDITION,SNOMED-CT,266934004,Transport problems (finding)
+172,CONDITION,SNOMED-CT,713458007,Lack of access to transportation (finding)
+178,CONDITION,SNOMED-CT,70704007,Sprain of wrist
+188,CONDITION,SNOMED-CT,271737000,Anemia (disorder)
+193,CONDITION,SNOMED-CT,39848009,Whiplash injury to neck
+207,CONDITION,SNOMED-CT,266948004,Has a criminal record (finding)
+208,CONDITION,SNOMED-CT,15777000,Prediabetes
+222,CONDITION,SNOMED-CT,6072007,Bleeding from anus
+223,CONDITION,SNOMED-CT,236077008,Protracted diarrhea
+224,CONDITION,SNOMED-CT,94260004,Secondary malignant neoplasm of colon
+225,CONDITION,SNOMED-CT,65966004,Fracture of forearm
+234,CONDITION,SNOMED-CT,307731004,Injury of tendon of the rotator cuff of shoulder
+235,CONDITION,SNOMED-CT,43878008,Streptococcal sore throat (disorder)
+241,CONDITION,SNOMED-CT,361055000,Misuses drugs (finding)
+269,CONDITION,SNOMED-CT,197927001,Recurrent urinary tract infection
+287,CONDITION,SNOMED-CT,55822004,Hyperlipidemia
+296,CONDITION,SNOMED-CT,68496003,Polyp of colon
+298,CONDITION,SNOMED-CT,49727002,Cough (finding)
+299,CONDITION,SNOMED-CT,386661006,Fever (finding)
+305,CONDITION,SNOMED-CT,192127007,Child attention deficit disorder
+307,CONDITION,SNOMED-CT,58150001,Fracture of clavicle
+310,CONDITION,SNOMED-CT,284549007,Laceration of hand
+315,CONDITION,SNOMED-CT,284551006,Laceration of foot
+327,CONDITION,SNOMED-CT,84229001,Fatigue (finding)
+331,CONDITION,SNOMED-CT,36955009,Loss of taste (finding)
+334,CONDITION,SNOMED-CT,233604007,Pneumonia (disorder)
+335,CONDITION,SNOMED-CT,389087006,Hypoxemia (disorder)
+336,CONDITION,SNOMED-CT,271825005,Respiratory distress (finding)
+337,CONDITION,SNOMED-CT,132281000119108,Acute deep venous thrombosis (disorder)
+362,CONDITION,SNOMED-CT,239872002,Osteoarthritis of hip
+397,CONDITION,SNOMED-CT,79586000,Tubal pregnancy
+438,CONDITION,SNOMED-CT,239873007,Osteoarthritis of knee
+444,CONDITION,SNOMED-CT,49436004,Atrial Fibrillation
+516,CONDITION,SNOMED-CT,62106007,Concussion with no loss of consciousness
+520,CONDITION,SNOMED-CT,65275009,Acute Cholecystitis
+521,CONDITION,SNOMED-CT,235919008,Cholelithiasis
+537,CONDITION,SNOMED-CT,40275004,Contact dermatitis
+568,CONDITION,SNOMED-CT,84757009,Epilepsy
+579,CONDITION,SNOMED-CT,91302008,Sepsis (disorder)
+587,CONDITION,SNOMED-CT,237602007,Metabolic syndrome X (disorder)
+589,CONDITION,SNOMED-CT,80394007,Hyperglycemia (disorder)
+598,CONDITION,SNOMED-CT,422034002,Diabetic retinopathy associated with type II diabetes mellitus (disorder)
+601,CONDITION,SNOMED-CT,1551000119108,Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (disorder)
+606,CONDITION,SNOMED-CT,368581000119106,Neuropathy due to type 2 diabetes mellitus (disorder)
+619,CONDITION,SNOMED-CT,64859006,Osteoporosis (disorder)
+624,CONDITION,SNOMED-CT,24079001,Atopic dermatitis
+653,CONDITION,SNOMED-CT,124171000119105,Chronic intractable migraine without aura
+654,CONDITION,SNOMED-CT,65363002,Otitis media
+672,CONDITION,SNOMED-CT,446096008,Perennial allergic rhinitis
+675,CONDITION,SNOMED-CT,241929008,Acute allergic reaction
+708,CONDITION,SNOMED-CT,254837009,Malignant neoplasm of breast (disorder)
+712,CONDITION,SNOMED-CT,224295006,Only received primary school education (finding)
+739,CONDITION,SNOMED-CT,230690007,Stroke
+752,CONDITION,SNOMED-CT,367498001,Seasonal allergic rhinitis
+792,CONDITION,SNOMED-CT,370247008,Facial laceration
+795,CONDITION,SNOMED-CT,431855005,Chronic kidney disease stage 1 (disorder)
+796,CONDITION,SNOMED-CT,127013003,Diabetic renal disease (disorder)
+853,CONDITION,SNOMED-CT,398254007,Preeclampsia
+880,CONDITION,SNOMED-CT,95417003,Primary fibromyalgia syndrome
+887,CONDITION,SNOMED-CT,43724002,Chill (finding)
+922,CONDITION,SNOMED-CT,233678006,Childhood asthma
+926,CONDITION,SNOMED-CT,75498004,Acute bacterial sinusitis (disorder)
+1138,CONDITION,SNOMED-CT,410429000,Cardiac Arrest
+1139,CONDITION,SNOMED-CT,429007001,History of cardiac arrest (situation)
+1148,CONDITION,SNOMED-CT,82423001,Chronic pain
+1150,CONDITION,SNOMED-CT,196416002,Impacted molars
+1161,CONDITION,SNOMED-CT,55680006,Drug overdose
+1163,CONDITION,SNOMED-CT,74400008,Appendicitis
+1164,CONDITION,SNOMED-CT,428251008,History of appendectomy
+1229,CONDITION,SNOMED-CT,263102004,Fracture subluxation of wrist
+1401,CONDITION,SNOMED-CT,53741008,Coronary Heart Disease
+1497,CONDITION,SNOMED-CT,201834006,Localized  primary osteoarthritis of the hand
+1501,CONDITION,SNOMED-CT,403191005,Second degree burn
+1578,CONDITION,SNOMED-CT,62564004,Concussion with loss of consciousness
+1646,CONDITION,SNOMED-CT,363406005,Malignant tumor of colon
+1734,CONDITION,SNOMED-CT,47693006,Rupture of appendix
+1777,CONDITION,SNOMED-CT,162573006,Suspected lung cancer (situation)
+1778,CONDITION,SNOMED-CT,254637007,Non-small cell lung cancer (disorder)
+1779,CONDITION,SNOMED-CT,424132000,Non-small cell carcinoma of lung  TNM stage 1 (disorder)
+1963,CONDITION,SNOMED-CT,239720000,Tear of meniscus of knee
+2122,CONDITION,SNOMED-CT,88805009,Chronic congestive heart failure (disorder)
+2171,CONDITION,SNOMED-CT,427419006,Transformed migraine (disorder)
+2189,CONDITION,SNOMED-CT,713197008,Recurrent rectal polyp
+2279,CONDITION,SNOMED-CT,203082005,Fibromyalgia (disorder)
+2337,CONDITION,SNOMED-CT,69896004,Rheumatoid arthritis
+2471,CONDITION,SNOMED-CT,32911000,Homeless (finding)
+2517,CONDITION,SNOMED-CT,267102003,Sore throat symptom (finding)
+2701,CONDITION,SNOMED-CT,443165006,Pathological fracture due to osteoporosis (disorder)
+2760,CONDITION,SNOMED-CT,408512008,Body mass index 40+ - severely obese (finding)
+2921,CONDITION,SNOMED-CT,248595008,Sputum finding (finding)
+2923,CONDITION,SNOMED-CT,66857006,Hemoptysis (finding)
+2932,CONDITION,SNOMED-CT,770349000,Sepsis caused by virus (disorder)
+3208,CONDITION,SNOMED-CT,267060006,Diarrhea symptom (finding)
+3362,CONDITION,SNOMED-CT,30832001,Rupture of patellar tendon
+3460,CONDITION,SNOMED-CT,185086009,Chronic obstructive bronchitis (disorder)
+3564,CONDITION,SNOMED-CT,126906006,Neoplasm of prostate
+3565,CONDITION,SNOMED-CT,92691004,Carcinoma in situ of prostate (disorder)
+3659,CONDITION,SNOMED-CT,33737001,Fracture of rib
+3695,CONDITION,SNOMED-CT,359817006,Closed fracture of hip
+3850,CONDITION,SNOMED-CT,25064002,Headache (finding)
+3857,CONDITION,SNOMED-CT,68962001,Muscle pain (finding)
+3858,CONDITION,SNOMED-CT,57676002,Joint pain (finding)
+3866,CONDITION,SNOMED-CT,65710008,Acute respiratory failure (disorder)
+4151,CONDITION,SNOMED-CT,87433001,Pulmonary emphysema (disorder)
+4273,CONDITION,SNOMED-CT,22298006,Myocardial Infarction
+4274,CONDITION,SNOMED-CT,399211009,History of myocardial infarction (situation)
+4327,CONDITION,SNOMED-CT,262574004,Bullet wound
+4616,CONDITION,SNOMED-CT,706870000,Acute pulmonary embolism (disorder)
+4617,CONDITION,SNOMED-CT,40095003,Injury of kidney (disorder)
+4618,CONDITION,SNOMED-CT,67782005,Acute respiratory distress syndrome (disorder)
+5020,CONDITION,SNOMED-CT,128188000,Cerebral palsy (disorder)
+5021,CONDITION,SNOMED-CT,221360009,Spasticity (finding)
+5024,CONDITION,SNOMED-CT,110359009,Intellectual disability (disorder)
+5025,CONDITION,SNOMED-CT,235595009,Gastroesophageal reflux disease (disorder)
+5027,CONDITION,SNOMED-CT,232353008,Perennial allergic rhinitis with seasonal variation
+5038,CONDITION,SNOMED-CT,195967001,Asthma
+5044,CONDITION,SNOMED-CT,35999006,Blighted ovum
+5101,CONDITION,SNOMED-CT,45816000,Pyelonephritis
+5156,CONDITION,SNOMED-CT,422587007,Nausea (finding)
+5157,CONDITION,SNOMED-CT,249497008,Vomiting symptom (finding)
+5232,CONDITION,SNOMED-CT,26929004,Alzheimer's disease (disorder)
+5571,CONDITION,SNOMED-CT,5602001,Opioid abuse (disorder)
+5795,CONDITION,SNOMED-CT,90560007,Gout
+6296,CONDITION,SNOMED-CT,110030002,Concussion injury of brain
+6297,CONDITION,SNOMED-CT,275272006,Brain damage - traumatic
+7020,CONDITION,SNOMED-CT,431856006,Chronic kidney disease stage 2 (disorder)
+7022,CONDITION,SNOMED-CT,90781000119102,Microalbuminuria due to type 2 diabetes mellitus (disorder)
+7594,CONDITION,SNOMED-CT,109838007,Overlapping malignant neoplasm of colon
+7724,CONDITION,SNOMED-CT,225444004,At risk for suicide (finding)
+7751,CONDITION,SNOMED-CT,449868002,Smokes tobacco daily
+8622,CONDITION,SNOMED-CT,83664006,Idiopathic atrophic hypothyroidism
+8638,CONDITION,SNOMED-CT,27942005,Shock (disorder)
+8686,CONDITION,SNOMED-CT,403192003,Third degree burn
+8861,CONDITION,SNOMED-CT,97331000119101,Macular edema and retinopathy due to type 2 diabetes mellitus (disorder)
+9310,CONDITION,SNOMED-CT,444470001,Injury of anterior cruciate ligament
+9329,CONDITION,SNOMED-CT,698754002,Chronic paralysis due to lesion of spinal cord
+9459,CONDITION,SNOMED-CT,314994000,Metastasis from malignant tumor of prostate (disorder)
+10085,CONDITION,SNOMED-CT,22253000,Pain (finding)
+10086,CONDITION,SNOMED-CT,398152000,Poor muscle tone (finding)
+10090,CONDITION,SNOMED-CT,157265008,Dislocation of hip joint (disorder)
+11218,CONDITION,SNOMED-CT,230265002,Familial Alzheimer's disease of early onset (disorder)
+11582,CONDITION,SNOMED-CT,76571007,Septic shock (disorder)
+12541,CONDITION,SNOMED-CT,76916001,Spina bifida occulta (disorder)
+13220,CONDITION,SNOMED-CT,7200002,Alcoholism
+16168,CONDITION,SNOMED-CT,68235000,Nasal congestion (finding)
+16279,CONDITION,SNOMED-CT,427089005,Male Infertility
+16280,CONDITION,SNOMED-CT,190905008,Cystic Fibrosis
+16290,CONDITION,SNOMED-CT,11218009,Infection caused by Pseudomonas aeruginosa
+17271,CONDITION,SNOMED-CT,444448004,Injury of medial collateral ligament of knee
+18907,CONDITION,SNOMED-CT,1501000119109,Proliferative diabetic retinopathy due to type II diabetes mellitus (disorder)
+19473,CONDITION,SNOMED-CT,93761005,Primary malignant neoplasm of colon
+23083,CONDITION,SNOMED-CT,425048006,Non-small cell carcinoma of lung  TNM stage 2 (disorder)
+27050,CONDITION,SNOMED-CT,161622006,History of lower limb amputation (situation)
+28936,CONDITION,SNOMED-CT,234466008,Acquired coagulation disorder (disorder)
+28937,CONDITION,SNOMED-CT,86175003,Injury of heart (disorder)
+30358,CONDITION,SNOMED-CT,370143000,Major depression disorder
+31728,CONDITION,SNOMED-CT,1734006,Fracture of the vertebral column with spinal cord injury
+38095,MEDICATION,RxNorm,1014676,cetirizine hydrochloride 5 MG Oral Tablet
+38096,MEDICATION,RxNorm,1870230,NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector
+38097,MEDICATION,RxNorm,1043400,Acetaminophen 21.7 MG/ML / Dextromethorphan Hydrobromide 1 MG/ML / doxylamine succinate 0.417 MG/ML Oral Solution
+38098,MEDICATION,RxNorm,198405,Ibuprofen 100 MG Oral Tablet
+38099,MEDICATION,RxNorm,313820,Acetaminophen 160 MG Chewable Tablet
+38100,MEDICATION,RxNorm,849574,Naproxen sodium 220 MG Oral Tablet
+38101,MEDICATION,RxNorm,1000126,1 ML medroxyPROGESTERone acetate 150 MG/ML Injection
+38102,MEDICATION,RxNorm,313782,Acetaminophen 325 MG Oral Tablet
+38103,MEDICATION,RxNorm,310798,Hydrochlorothiazide 25 MG Oral Tablet
+38104,MEDICATION,RxNorm,308136,amLODIPine 2.5 MG Oral Tablet
+38105,MEDICATION,RxNorm,314076,lisinopril 10 MG Oral Tablet
+38124,MEDICATION,RxNorm,562251,Amoxicillin 250 MG / Clavulanate 125 MG Oral Tablet
+38127,MEDICATION,RxNorm,310965,Ibuprofen 200 MG Oral Tablet
+38134,MEDICATION,RxNorm,1049630,diphenhydrAMINE Hydrochloride 25 MG Oral Tablet
+38135,MEDICATION,RxNorm,311989,Nitrofurantoin 5 MG/ML Oral Suspension
+38136,MEDICATION,RxNorm,1094107,Phenazopyridine hydrochloride 100 MG Oral Tablet
+38137,MEDICATION,RxNorm,209387,Acetaminophen 325 MG Oral Tablet [Tylenol]
+38145,MEDICATION,RxNorm,311995,NITROFURANTOIN  MACROCRYSTALS 50 MG Oral Capsule
+38151,MEDICATION,RxNorm,834061,Penicillin V Potassium 250 MG Oral Tablet
+38153,MEDICATION,RxNorm,757594,Jolivette 28 Day Pack
+38154,MEDICATION,RxNorm,748962,Camila 28 Day Pack
+38156,MEDICATION,RxNorm,748879,Levora 0.15/30 28 Day Pack
+38157,MEDICATION,RxNorm,831533,Errin 28 Day Pack
+38159,MEDICATION,RxNorm,1856546,Kyleena 19.5 MG Intrauterine System
+38160,MEDICATION,RxNorm,749762,Seasonique 91 Day Pack
+38162,MEDICATION,RxNorm,807283,Mirena 52 MG Intrauterine System
+38163,MEDICATION,RxNorm,1605257,Liletta 52 MG Intrauterine System
+38169,MEDICATION,RxNorm,748856,Yaz 28 Day Pack
+38172,MEDICATION,RxNorm,1534809,168 HR Ethinyl Estradiol 0.00146 MG/HR / norelgestromin 0.00625 MG/HR Transdermal System
+38176,MEDICATION,RxNorm,389221,Etonogestrel 68 MG Drug Implant
+38179,MEDICATION,RxNorm,1367439,NuvaRing 0.12/0.015 MG per 24HR 21 Day Vaginal Ring
+38181,MEDICATION,RxNorm,1359133,Estrostep Fe 28 Day Pack
+38187,MEDICATION,RxNorm,1803932,Leucovorin 100 MG Injection
+38188,MEDICATION,RxNorm,1736776,10 ML oxaliplatin 5 MG/ML Injection
+38212,MEDICATION,RxNorm,978950,Natazia 28 Day Pack
+38217,MEDICATION,RxNorm,751905,Trinessa 28 Day Pack
+38232,MEDICATION,RxNorm,314231,Simvastatin 10 MG Oral Tablet
+38242,MEDICATION,RxNorm,608139,atomoxetine 100 MG Oral Capsule
+38254,MEDICATION,RxNorm,1049625,Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet]
+38256,MEDICATION,RxNorm,1049504,Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin]
+38257,MEDICATION,RxNorm,895994,120 ACTUAT Fluticasone propionate 0.044 MG/ACTUAT Metered Dose Inhaler
+38258,MEDICATION,RxNorm,2123111,NDA020503 200 ACTUAT Albuterol 0.09 MG/ACTUAT Metered Dose Inhaler
+38326,MEDICATION,RxNorm,854235,0.4 ML Enoxaparin sodium 100 MG/ML Prefilled Syringe
+38329,MEDICATION,RxNorm,198440,Acetaminophen 500 MG Oral Tablet
+38331,MEDICATION,RxNorm,854252,1 ML Enoxaparin sodium 150 MG/ML Prefilled Syringe
+38397,MEDICATION,RxNorm,834102,Penicillin V Potassium 500 MG Oral Tablet
+38418,MEDICATION,RxNorm,477045,Chlorpheniramine Maleate 2 MG/ML Oral Solution
+38515,MEDICATION,RxNorm,855332,Warfarin Sodium 5 MG Oral Tablet
+38516,MEDICATION,RxNorm,897718,Verapamil Hydrochloride 40 MG
+38517,MEDICATION,RxNorm,197604,Digoxin 0.125 MG Oral Tablet
+38590,MEDICATION,RxNorm,997488,Fexofenadine hydrochloride 30 MG Oral Tablet
+38594,MEDICATION,RxNorm,1659263,1 ML heparin sodium  porcine 5000 UNT/ML Injection
+38595,MEDICATION,RxNorm,313002,Sodium Chloride 9 MG/ML Injectable Solution
+38596,MEDICATION,RxNorm,1740467,2 ML Ondansetron 2 MG/ML Injection
+38597,MEDICATION,RxNorm,1732136,1 ML Morphine Sulfate 5 MG/ML Injection
+38598,MEDICATION,RxNorm,1659149,Piperacillin 4000 MG / tazobactam 500 MG Injection
+38600,MEDICATION,RxNorm,311700,Midazolam 1 MG/ML Injectable Solution
+38601,MEDICATION,RxNorm,1808217,100 ML Propofol 10 MG/ML Injection
+38602,MEDICATION,RxNorm,1234995,Rocuronium bromide 10 MG/ML Injectable Solution
+38603,MEDICATION,RxNorm,542347,Isoflurane 999 MG/ML Inhalant Solution
+38604,MEDICATION,RxNorm,1729584,remifentanil 2 MG Injection
+38605,MEDICATION,RxNorm,861467,Meperidine Hydrochloride 50 MG Oral Tablet
+38606,MEDICATION,RxNorm,2001499,Vitamin B 12 5 MG/ML Injectable Solution
+38608,MEDICATION,RxNorm,106258,Hydrocortisone 10 MG/ML Topical Cream
+38609,MEDICATION,RxNorm,1014678,cetirizine hydrochloride 10 MG Oral Tablet
+38617,MEDICATION,RxNorm,206905,Ibuprofen 400 MG Oral Tablet [Ibu]
+38622,MEDICATION,RxNorm,749882,Norinyl 1+50 28 Day Pack
+38624,MEDICATION,RxNorm,749785,Ortho Tri-Cyclen 28 Day Pack
+38625,MEDICATION,RxNorm,1366343,Levonorgestrel 0.00354 MG/HR Drug Implant
+38626,MEDICATION,RxNorm,197591,Diazepam 5 MG Oral Tablet
+38629,MEDICATION,RxNorm,1659131,piperacillin 2000 MG / tazobactam 250 MG Injection
+38630,MEDICATION,RxNorm,1807510,150 ML vancomycin 5 MG/ML Injection
+38631,MEDICATION,RxNorm,860975,24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet
+38652,MEDICATION,RxNorm,904419,Alendronic acid 10 MG Oral Tablet
+38655,MEDICATION,RxNorm,665078,Loratadine 5 MG Chewable Tablet
+38681,MEDICATION,RxNorm,1049221,Acetaminophen 325 MG / Oxycodone Hydrochloride 5 MG Oral Tablet
+38683,MEDICATION,RxNorm,309097,Cefuroxime 250 MG Oral Tablet
+38689,MEDICATION,RxNorm,312617,predniSONE 5 MG Oral Tablet
+38693,MEDICATION,RxNorm,583214,Paclitaxel 100 MG Injection
+38733,MEDICATION,RxNorm,597195,Carboplatin 10 MG/ML Injectable Solution
+38836,MEDICATION,RxNorm,309362,Clopidogrel 75 MG Oral Tablet
+38837,MEDICATION,RxNorm,1804799,Alteplase 100 MG Injection
+38856,MEDICATION,RxNorm,308192,Amoxicillin 500 MG Oral Tablet
+38874,MEDICATION,RxNorm,106892,insulin human  isophane 70 UNT/ML / Regular Insulin  Human 30 UNT/ML Injectable Suspension [Humulin]
+38977,MEDICATION,RxNorm,198014,Naproxen 500 MG Oral Tablet
+38978,MEDICATION,RxNorm,833135,Milnacipran hydrochloride 100 MG Oral Tablet
+38989,MEDICATION,RxNorm,1809104,5 ML SUFentanil 0.05 MG/ML Injection
+38990,MEDICATION,RxNorm,857005,Acetaminophen 325 MG / HYDROcodone Bitartrate 7.5 MG Oral Tablet
+38996,MEDICATION,RxNorm,596926,duloxetine 20 MG Delayed Release Oral Capsule
+39205,MEDICATION,RxNorm,1660014,1 ML Epinephrine 1 MG/ML Injection
+39206,MEDICATION,RxNorm,834357,3 ML Amiodarone hydrocholoride 50 MG/ML Prefilled Syringe
+39207,MEDICATION,RxNorm,1190795,Atropine Sulfate 1 MG/ML Injectable Solution
+39215,MEDICATION,RxNorm,1860154,Abuse-Deterrent 12 HR Oxycodone Hydrochloride 15 MG Extended Release Oral Tablet
+39221,MEDICATION,RxNorm,856987,Acetaminophen 300 MG / HYDROcodone Bitartrate 5 MG Oral Tablet
+39399,MEDICATION,RxNorm,242969,4 ML norepinephrine 1 MG/ML Injection
+39415,MEDICATION,RxNorm,312961,Simvastatin 20 MG Oral Tablet
+39416,MEDICATION,RxNorm,197361,Amlodipine 5 MG Oral Tablet
+39417,MEDICATION,RxNorm,705129,Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+39605,MEDICATION,RxNorm,199224,anastrozole 1 MG Oral Tablet
+39606,MEDICATION,RxNorm,1946840,Verzenio 100 MG Oral Tablet
+39619,MEDICATION,RxNorm,1091392,Methylphenidate Hydrochloride 20 MG Oral Tablet
+39639,MEDICATION,RxNorm,204892,clonazePAM 0.25 MG Oral Tablet
+39793,MEDICATION,RxNorm,1736854,Cisplatin 50 MG Injection
+39840,MEDICATION,RxNorm,993770,Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet
+39892,MEDICATION,RxNorm,308182,Amoxicillin 250 MG Oral Capsule
+39898,MEDICATION,RxNorm,835603,tramadol hydrochloride 50 MG Oral Tablet
+40072,MEDICATION,RxNorm,310325,ferrous sulfate 325 MG Oral Tablet
+40209,MEDICATION,RxNorm,313988,Furosemide 40 MG Oral Tablet
+40210,MEDICATION,RxNorm,200033,carvedilol 25 MG Oral Tablet
+40211,MEDICATION,RxNorm,314077,lisinopril 20 MG Oral Tablet
+40216,MEDICATION,RxNorm,1719286,10 ML Furosemide 10 MG/ML Injection
+40577,MEDICATION,RxNorm,105585,Methotrexate 2.5 MG Oral Tablet
+40603,MEDICATION,RxNorm,245134,72 HR Fentanyl 0.025 MG/HR Transdermal System
+40610,MEDICATION,RxNorm,1860491,12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule
+41288,MEDICATION,RxNorm,1649987,doxycycline hyclate 100 MG
+41324,MEDICATION,RxNorm,197378,Astemizole 10 MG Oral Tablet
+42182,MEDICATION,RxNorm,896209,60 ACTUAT Fluticasone propionate 0.25 MG/ACTUAT / salmeterol 0.05 MG/ACTUAT Dry Powder Inhaler
+42298,MEDICATION,RxNorm,1860480,1 ML DOCEtaxel 20 MG/ML Injection
+42299,MEDICATION,RxNorm,752899,0.25 ML Leuprolide Acetate 30 MG/ML Prefilled Syringe
+42499,MEDICATION,RxNorm,212446,Azithromycin 250mg
+42838,MEDICATION,RxNorm,259255,Atorvastatin 80 MG Oral Tablet
+42839,MEDICATION,RxNorm,833036,Captopril 25 MG Oral Tablet
+43321,MEDICATION,RxNorm,997501,Fexofenadine hydrochloride 60 MG Oral Tablet
+44008,MEDICATION,RxNorm,310436,Galantamine 4 MG Oral Tablet
+44305,MEDICATION,RxNorm,351266,buprenorphine 2 MG / naloxone 0.5 MG Sublingual Tablet
+44356,MEDICATION,RxNorm,243670,Aspirin 81 MG Oral Tablet
+44500,MEDICATION,RxNorm,197319,Allopurinol 100 MG Oral Tablet
+44859,MEDICATION,RxNorm,979492,losartan potassium 50 MG Oral Tablet
+44922,MEDICATION,RxNorm,483438,pregabalin 100 MG Oral Capsule
+44928,MEDICATION,RxNorm,1734919,Cyclophosphamide 1000 MG Injection
+44936,MEDICATION,RxNorm,727762,5 ML fulvestrant 50 MG/ML Prefilled Syringe
+44937,MEDICATION,RxNorm,1601380,palbociclib 100 MG Oral Capsule
+46599,MEDICATION,RxNorm,197541,Colchicine 0.6 MG Oral Tablet
+46890,MEDICATION,RxNorm,205923,1 ML Epoetin Alfa 4000 UNT/ML Injection [Epogen]
+48675,MEDICATION,RxNorm,312938,Sertraline 100 MG Oral Tablet
+48738,MEDICATION,RxNorm,198031,24hr nicotine transdermal patch
+49151,MEDICATION,RxNorm,308971,Carbamazepine[Tegretol]
+49425,MEDICATION,RxNorm,996740,Memantine hydrochloride 2 MG/ML Oral Solution
+49753,MEDICATION,RxNorm,966222,Levothyroxine Sodium 0.075 MG Oral Tablet
+49817,MEDICATION,RxNorm,997223,Donepezil hydrochloride 10 MG Oral Tablet
+49819,MEDICATION,RxNorm,1100184,Donepezil hydrochloride 23 MG Oral Tablet
+49856,MEDICATION,RxNorm,311372,Loratadine 10 MG Oral Tablet
+50025,MEDICATION,RxNorm,1732186,100 ML Epirubicin Hydrochloride 2 MG/ML Injection
+50069,MEDICATION,RxNorm,309045,Cefaclor 250 MG Oral Capsule
+50249,MEDICATION,RxNorm,235389,Mestranol / Norethynodrel [Enovid]
+54681,MEDICATION,RxNorm,284215,Clindamycin 300mg
+56422,MEDICATION,RxNorm,856980,Acetaminophen/Hydrocodone
+57500,MEDICATION,RxNorm,312615,predniSONE 20 MG Oral Tablet
+60703,MEDICATION,RxNorm,205532,Pulmozyme (Dornase Alfa)
+60704,MEDICATION,RxNorm,198767,Pancreatin 600 MG Oral Tablet
+60707,MEDICATION,RxNorm,1665227,20 ML Ciprofloxacin 10 MG/ML Injection
+62005,MEDICATION,RxNorm,1656354,sacubitril 97 MG / valsartan 103 MG Oral Tablet
+62263,MEDICATION,RxNorm,198240,Tamoxifen 10 MG Oral Tablet
+62264,MEDICATION,RxNorm,2119714,5 ML hyaluronidase-oysk 2000 UNT/ML / trastuzumab 120 MG/ML Injection
+62326,MEDICATION,RxNorm,313185,Tacrine 10 MG Oral Capsule
+62699,MEDICATION,RxNorm,1790099,10 ML Doxorubicin Hydrochloride 2 MG/ML Injection
+63565,MEDICATION,RxNorm,979485,losartan potassium 25 MG Oral Tablet
+64936,MEDICATION,RxNorm,141962,Azithromycin 250 MG Oral Capsule
+74521,MEDICATION,RxNorm,105078,Penicillin G 375 MG/ML Injectable Solution
+74613,MEDICATION,RxNorm,241834,cycloSPORINE  modified 100 MG Oral Capsule
+75199,MEDICATION,RxNorm,1599803,24 HR Donepezil hydrochloride 10 MG / Memantine hydrochloride 28 MG Extended Release Oral Capsule
+78625,MEDICATION,RxNorm,789980,Ampicillin 100 MG/ML Injectable Solution
+80252,MEDICATION,RxNorm,245314,Albuterol 5 MG/ML Inhalation Solution
+80253,MEDICATION,RxNorm,1807513,vancomycin 1000 MG Injection
+80256,MEDICATION,RxNorm,2103182,1 ML Vasopressin (USP) 20 UNT/ML Injection
+80384,MEDICATION,RxNorm,141918,Terfenadine 60 MG Oral Tablet
+81102,MEDICATION,RxNorm,1049635,Acetaminophen 325 MG / oxyCODONE Hydrochloride 2.5 MG Oral Tablet
+86010,MEDICATION,RxNorm,1664986,Aztreonam 2000 MG Injection
+89006,MEDICATION,RxNorm,1735006,10 ML Fentanyl 0.05 MG/ML Injection
+89030,MEDICATION,RxNorm,2047241,baricitinib 2 MG Oral Tablet
+94525,PROCEDURE,SNOMED-CT,430193006,Medication Reconciliation (procedure)
+94528,PROCEDURE,SNOMED-CT,395142003,Allergy screening test
+94531,PROCEDURE,SNOMED-CT,23426006,Measurement of respiratory function (procedure)
+94532,PROCEDURE,SNOMED-CT,288086009,Suture open wound
+94533,PROCEDURE,SNOMED-CT,384700001,Injection of tetanus antitoxin
+94535,PROCEDURE,SNOMED-CT,19490002,Ankle X-ray
+94536,PROCEDURE,SNOMED-CT,274474001,Bone immobilization
+94537,PROCEDURE,SNOMED-CT,710841007,Assessment of anxiety (procedure)
+94538,PROCEDURE,SNOMED-CT,171207006,Depression screening (procedure)
+94539,PROCEDURE,SNOMED-CT,715252007,Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+94540,PROCEDURE,SNOMED-CT,428211000124100,Assessment of substance use (procedure)
+94541,PROCEDURE,SNOMED-CT,868187001,Assessment using Car  Relax  Alone  Forget  Friends  Trouble Screening Test (procedure)
+94542,PROCEDURE,SNOMED-CT,386516004,Anticipatory guidance (procedure)
+94551,PROCEDURE,SNOMED-CT,76601001,Intramuscular injection
+94560,PROCEDURE,SNOMED-CT,370995009,Health risks education (procedure)
+94578,PROCEDURE,SNOMED-CT,710824005,Assessment of health and social care needs (procedure)
+94582,PROCEDURE,SNOMED-CT,454711000124102,Depression screening using Patient Health Questionnaire Two-Item score (procedure)
+94592,PROCEDURE,SNOMED-CT,866148006,Screening for domestic abuse (procedure)
+94596,PROCEDURE,SNOMED-CT,763302001,Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+94623,PROCEDURE,SNOMED-CT,269911007,Sputum examination (procedure)
+94639,PROCEDURE,SNOMED-CT,252160004,Standard pregnancy test
+94640,PROCEDURE,SNOMED-CT,169230002,Ultrasound scan for fetal viability
+94641,PROCEDURE,SNOMED-CT,274804006,Evaluation of uterine fundal height
+94642,PROCEDURE,SNOMED-CT,225158009,Auscultation of the fetal heart
+94643,PROCEDURE,SNOMED-CT,44608003,Blood typing  RH typing
+94644,PROCEDURE,SNOMED-CT,104091002,Hemoglobin / Hematocrit / Platelet count
+94645,PROCEDURE,SNOMED-CT,47758006,Hepatitis B Surface Antigen Measurement
+94646,PROCEDURE,SNOMED-CT,31676001,Human immunodeficiency virus antigen test
+94647,PROCEDURE,SNOMED-CT,310861008,Chlamydia antigen test
+94648,PROCEDURE,SNOMED-CT,165829005,Gonorrhea infection test
+94650,PROCEDURE,SNOMED-CT,269828009,Syphilis infection test
+94651,PROCEDURE,SNOMED-CT,117010004,Urine culture
+94653,PROCEDURE,SNOMED-CT,90226004,Cytopathology procedure  preparation of smear  genital source
+94654,PROCEDURE,SNOMED-CT,713106006,Screening for drug abuse (procedure)
+94655,PROCEDURE,SNOMED-CT,395123002,Urine screening test for diabetes
+94656,PROCEDURE,SNOMED-CT,104375008,Hepatitis C antibody test
+94657,PROCEDURE,SNOMED-CT,169690007,Rubella screening
+94658,PROCEDURE,SNOMED-CT,104326007,Measurement of Varicella-zoster virus antibody
+94659,PROCEDURE,SNOMED-CT,28163009,Skin test for tuberculosis
+94660,PROCEDURE,SNOMED-CT,167271000,Urine protein test
+94661,PROCEDURE,SNOMED-CT,5880005,Physical examination of mother
+94665,PROCEDURE,SNOMED-CT,443529005,Screening for chromosomal aneuploidy in prenatal amniotic fluid
+94666,PROCEDURE,SNOMED-CT,271442007,Fetal anatomy study
+94667,PROCEDURE,SNOMED-CT,275833003,Alpha-fetoprotein test
+94681,PROCEDURE,SNOMED-CT,399014008,Vaccination for diphtheria  pertussis  and tetanus
+94682,PROCEDURE,SNOMED-CT,268556000,Urine screening for glucose
+94689,PROCEDURE,SNOMED-CT,118001005,Streptococcus pneumoniae group B antigen test
+94692,PROCEDURE,SNOMED-CT,85548006,Episiotomy
+94693,PROCEDURE,SNOMED-CT,66348005,Childbirth
+94704,PROCEDURE,SNOMED-CT,10383002,Counseling for termination of pregnancy
+94705,PROCEDURE,SNOMED-CT,714812005,Induced termination of pregnancy
+94706,PROCEDURE,SNOMED-CT,386394001,Pregnancy termination care
+94711,PROCEDURE,SNOMED-CT,261352009,Face mask (physical object)
+94725,PROCEDURE,SNOMED-CT,399208008,Plain chest X-ray (procedure)
+94764,PROCEDURE,SNOMED-CT,229064008,Movement therapy (regime/therapy)
+94825,PROCEDURE,SNOMED-CT,117015009,Throat culture (procedure)
+94844,PROCEDURE,SNOMED-CT,237001001,Augmentation of labor
+94845,PROCEDURE,SNOMED-CT,11466000,Cesarean section
+94924,PROCEDURE,SNOMED-CT,65200003,Insertion of intrauterine contraceptive device
+94900,PROCEDURE,SNOMED-CT,301807007,Removal of subcutaneous contraceptive
+94901,PROCEDURE,SNOMED-CT,169553002,Insertion of subcutaneous contraceptive
+95125,PROCEDURE,SNOMED-CT,68254000,Removal of intrauterine device
+95146,PROCEDURE,SNOMED-CT,14768001,Peripheral blood smear interpretation
+95147,PROCEDURE,SNOMED-CT,415300000,Review of systems (procedure)
+95149,PROCEDURE,SNOMED-CT,162676008,Brief general examination (procedure)
+95174,PROCEDURE,SNOMED-CT,18946005,Epidural anesthesia
+95198,PROCEDURE,SNOMED-CT,287664005,Bilateral tubal ligation
+95222,PROCEDURE,SNOMED-CT,73761001,Colonoscopy
+95223,PROCEDURE,SNOMED-CT,387607004,Construction of diverting colostomy
+95224,PROCEDURE,SNOMED-CT,703423002,Combined chemotherapy and radiation therapy (procedure)
+95227,PROCEDURE,SNOMED-CT,1225002,Upper arm X-ray
+95329,PROCEDURE,SNOMED-CT,46706006,Replacement of contraceptive intrauterine device
+95470,PROCEDURE,SNOMED-CT,104435004,Screening for occult blood in feces (procedure)
+95471,PROCEDURE,SNOMED-CT,274031008,Rectal polypectomy
+95494,PROCEDURE,SNOMED-CT,762993000,Assessment using Morse Fall Scale (procedure)
+95496,PROCEDURE,SNOMED-CT,168594001,Clavicle X-ray
+95497,PROCEDURE,SNOMED-CT,305428000,Admission to orthopedic department
+95609,PROCEDURE,SNOMED-CT,371908008,Oxygen administration by mask (procedure)
+95610,PROCEDURE,SNOMED-CT,431182000,Placing subject in prone position (procedure)
+95726,PROCEDURE,SNOMED-CT,180325003,Electrical cardioversion
+95813,PROCEDURE,SNOMED-CT,18286008,Catheter ablation of tissue of heart
+95905,PROCEDURE,SNOMED-CT,180256009,Subcutaneous immunotherapy
+95927,PROCEDURE,SNOMED-CT,29303009,Electrocardiographic procedure
+95928,PROCEDURE,SNOMED-CT,426701000119108,Ultrasonography of abdomen  right upper quadrant and epigastrium
+95929,PROCEDURE,SNOMED-CT,52765003,Intubation
+95930,PROCEDURE,SNOMED-CT,45595009,Laparoscopic Removal of Gall Bladder
+96058,PROCEDURE,SNOMED-CT,31208007,Medical induction of labor
+96184,PROCEDURE,SNOMED-CT,169673001,Antenatal RhD antibody screening
+96185,PROCEDURE,SNOMED-CT,51116004,RhD passive immunization
+96314,PROCEDURE,SNOMED-CT,54550000,Seizure Count Cerebral Cortex Electroencephalogram (EEG)
+96364,PROCEDURE,SNOMED-CT,312681000,Bone density scan (procedure)
+96562,PROCEDURE,SNOMED-CT,313191000,Injection of adrenaline
+96624,PROCEDURE,SNOMED-CT,24623002,Screening mammography (procedure)
+96625,PROCEDURE,SNOMED-CT,1571000087109,Ultrasonography of bilateral breasts (procedure)
+96626,PROCEDURE,SNOMED-CT,122548005,Biopsy of breast (procedure)
+96627,PROCEDURE,SNOMED-CT,434363004,Human epidermal growth factor receptor 2 gene detection by fluorescence in situ hybridization (procedure)
+96628,PROCEDURE,SNOMED-CT,433114000,Human epidermal growth factor receptor 2 gene detection by immunohistochemistry (procedure)
+96629,PROCEDURE,SNOMED-CT,367336001,Chemotherapy (procedure)
+96644,PROCEDURE,SNOMED-CT,396487001,Sentinel lymph node biopsy (procedure)
+96645,PROCEDURE,SNOMED-CT,443497002,Excision of sentinel lymph node (procedure)
+96646,PROCEDURE,SNOMED-CT,392021009,Lumpectomy of breast (procedure)
+96656,PROCEDURE,SNOMED-CT,33195004,Teleradiotherapy procedure (procedure)
+96695,PROCEDURE,SNOMED-CT,71651007,Mammography (procedure)
+96754,PROCEDURE,SNOMED-CT,40701008,Echocardiography (procedure)
+96755,PROCEDURE,SNOMED-CT,433112001,Percutaneous mechanical thrombectomy of portal vein using fluoroscopic guidance
+97139,PROCEDURE,SNOMED-CT,180207008,Intravenous blood transfusion of packed cells (procedure)
+97327,PROCEDURE,SNOMED-CT,38102005,Open Removal of Gall Bladder
+97907,PROCEDURE,SNOMED-CT,447365002,Insertion of biventricular implantable cardioverter defibrillator
+97940,PROCEDURE,SNOMED-CT,65546002,Extraction of wisdom tooth
+98044,PROCEDURE,SNOMED-CT,60027007,X-ray or wrist
+98359,PROCEDURE,SNOMED-CT,430701006,Resuscitation using intravenous fluid (procedure)
+98360,PROCEDURE,SNOMED-CT,449214001,Transfer to stepdown unit (procedure)
+98361,PROCEDURE,SNOMED-CT,305351004,Admit to ICU (procedure)
+98624,PROCEDURE,SNOMED-CT,65588006,Premature birth of newborn
+98695,PROCEDURE,SNOMED-CT,69031006,Excision of breast tissue (procedure)
+98723,PROCEDURE,SNOMED-CT,228557008,Cognitive and behavioral therapy
+99025,PROCEDURE,SNOMED-CT,43075005,Partial resection of colon
+99192,PROCEDURE,SNOMED-CT,418891003,Computed tomography of chest and abdomen
+99193,PROCEDURE,SNOMED-CT,432231006,Fine needle aspiration biopsy of lung (procedure)
+99194,PROCEDURE,SNOMED-CT,698354004,Magnetic resonance imaging for measurement of brain volume (procedure)
+99195,PROCEDURE,SNOMED-CT,398171003,Hearing examination (procedure)
+99197,PROCEDURE,SNOMED-CT,16335031000119103,High resolution computed tomography of chest without contrast (procedure)
+99734,PROCEDURE,SNOMED-CT,173160006,Diagnostic fiberoptic bronchoscopy (procedure)
+99834,PROCEDURE,SNOMED-CT,74016001,Knee X-ray
+100099,PROCEDURE,SNOMED-CT,762998009,Assessment using New York Heart Association Classification (procedure)
+100369,PROCEDURE,SNOMED-CT,311791003,Information gathering (procedure)
+101042,PROCEDURE,SNOMED-CT,423475008,Heart failure education (procedure)
+101383,PROCEDURE,SNOMED-CT,183856001,Referral to hypertension clinic
+102363,PROCEDURE,SNOMED-CT,236931002,Methotrexate injection into tubal pregnancy
+102656,PROCEDURE,SNOMED-CT,699253003,Surgical manipulation of joint of knee
+102798,PROCEDURE,SNOMED-CT,127783003,Spirometry (procedure)
+102799,PROCEDURE,SNOMED-CT,15081005,Pulmonary rehabilitation (regime/therapy)
+102945,PROCEDURE,SNOMED-CT,410006001,Digital examination of rectum
+102963,PROCEDURE,SNOMED-CT,65575008,Biopsy of prostate
+102964,PROCEDURE,SNOMED-CT,90470006,Prostatectomy
+103063,PROCEDURE,SNOMED-CT,22523008,Vasectomy
+103151,PROCEDURE,SNOMED-CT,268425006,Pelvis X-ray
+103925,PROCEDURE,SNOMED-CT,236974004,Instrumental delivery
+104832,PROCEDURE,SNOMED-CT,415070008,Percutaneous coronary intervention
+104833,PROCEDURE,SNOMED-CT,232717009,Coronary artery bypass grafting
+105504,PROCEDURE,SNOMED-CT,112798008,Insertion of endotracheal tube (procedure)
+105506,PROCEDURE,SNOMED-CT,26763009,Controlled ventilation procedure and therapy  initiation and management (procedure)
+105507,PROCEDURE,SNOMED-CT,302497006,Hemodialysis (procedure)
+105906,PROCEDURE,SNOMED-CT,112790001,Nasal sinus endoscopy (procedure)
+105989,PROCEDURE,SNOMED-CT,88039007,Transplant of lung (procedure)
+107978,PROCEDURE,SNOMED-CT,177157003,Spontaneous breech delivery
+108452,PROCEDURE,SNOMED-CT,171231001,Asthma screening
+109164,PROCEDURE,SNOMED-CT,76746007,Cardiovascular stress testing (procedure)
+109393,PROCEDURE,SNOMED-CT,290045001,Kitchen practice
+109394,PROCEDURE,SNOMED-CT,229095001,Exercise class
+109623,PROCEDURE,SNOMED-CT,241055006,Mammogram - symptomatic (procedure)
+110387,PROCEDURE,SNOMED-CT,80146002,Appendectomy
+110945,PROCEDURE,SNOMED-CT,265764009,Renal dialysis (procedure)
+115039,PROCEDURE,SNOMED-CT,183450002,Admission to burn unit
+115040,PROCEDURE,SNOMED-CT,305340004,Admission to long stay hospital
+116087,PROCEDURE,SNOMED-CT,234262008,Excision of axillary lymph node (procedure)
+121744,PROCEDURE,SNOMED-CT,35025007,Manual pelvic examination (procedure)
+124381,PROCEDURE,SNOMED-CT,408919008,Psychosocial care (regime/therapy)
+129466,PROCEDURE,SNOMED-CT,40617009,Artificial respiration (procedure)
+129467,PROCEDURE,SNOMED-CT,243174005,Weaning from mechanically assisted ventilation (procedure)
+131557,PROCEDURE,SNOMED-CT,104173009,Sputum Culture
+131559,PROCEDURE,SNOMED-CT,82078001,Take blood sample
+131565,PROCEDURE,SNOMED-CT,113076002,Oral Glucose Tolerance Test
+135735,PROCEDURE,SNOMED-CT,385798007,Radiation therapy care (regime/therapy)
+138714,PROCEDURE,SNOMED-CT,76164006,Biopsy of colon
+141064,PROCEDURE,SNOMED-CT,91602002,Thoracentesis (procedure)
+141695,PROCEDURE,SNOMED-CT,445912000,Excision of fallopian tube and surgical removal of ectopic pregnancy
+148236,PROCEDURE,SNOMED-CT,429609002,Lung volume reduction surgery (procedure)
+153875,PROCEDURE,SNOMED-CT,167995008,Sputum microscopy (procedure)
+164950,PROCEDURE,SNOMED-CT,305425002,Admission to neurosurgical department
