@@ -1,0 +1,19 @@
+{
+  "backend": "member3",
+  "python": "3.10.10 (tags/v3.10.10:aad5f6a, Feb  7 2023, 17:20:36) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "logical_cpus": 16,
+  "transactions": 51347,
+  "unique_items": 542,
+  "mean_items": 3.456112333729332,
+  "sha256": "9bf19dc7e48be92eccb2e1a85bb7ffd08f0a7a886c44ed4fad2ee218b068adcd",
+  "repeats": 3,
+  "packages": {
+    "numpy": "2.2.6",
+    "psutil": "7.2.2",
+    "pandas": "2.3.3",
+    "mlxtend": "0.23.4"
+  },
+  "timing": "Mining including algorithm-specific input representation; excludes imports, CSV loading, rules and exports.",
+  "memory": "Additional sampled process RSS above loaded-input baseline, 2 ms interval; brief peaks may be missed. Full RSS also recorded."
+}

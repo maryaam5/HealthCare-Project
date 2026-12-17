@@ -1,0 +1,79 @@
+support,itemsets,item_count,descriptions,support_count
+0.2688569926188482,"[""13""]",1,CONDITION: Full-time employment (finding),13805
+0.17334995228543051,"[""94578""]",1,PROCEDURE: Assessment of health and social care needs (procedure),8901
+0.15954194013282177,"[""94538""]",1,PROCEDURE: Depression screening (procedure),8192
+0.15903558143611116,"[""38105""]",1,MEDICATION: lisinopril 10 MG Oral Tablet,8166
+0.14624028667692368,"[""38103""]",1,MEDICATION: Hydrochlorothiazide 25 MG Oral Tablet,7509
+0.13515882135275673,"[""94538"", ""94582""]",2,PROCEDURE: Depression screening (procedure) | PROCEDURE: Depression screening using Patient Health Questionnaire Two-Item score (procedure),6940
+0.13515882135275673,"[""94582""]",1,PROCEDURE: Depression screening using Patient Health Questionnaire Two-Item score (procedure),6940
+0.12748553956414202,"[""94538"", ""94578""]",2,PROCEDURE: Depression screening (procedure) | PROCEDURE: Assessment of health and social care needs (procedure),6546
+0.12734921222271992,"[""94538"", ""94578"", ""94582""]",3,PROCEDURE: Depression screening (procedure) | PROCEDURE: Assessment of health and social care needs (procedure) | PROCEDURE: Depression screening using Patient Health Questionnaire Two-Item score (procedure),6539
+0.12734921222271992,"[""94578"", ""94582""]",2,PROCEDURE: Assessment of health and social care needs (procedure) | PROCEDURE: Depression screening using Patient Health Questionnaire Two-Item score (procedure),6539
+0.12072759849650418,"[""94540""]",1,PROCEDURE: Assessment of substance use (procedure),6199
+0.11745574230237404,"[""94525""]",1,PROCEDURE: Medication Reconciliation (procedure),6031
+0.11572243753286462,"[""38104""]",1,MEDICATION: amLODIPine 2.5 MG Oral Tablet,5942
+0.10538103491927474,"[""13"", ""94578""]",2,CONDITION: Full-time employment (finding) | PROCEDURE: Assessment of health and social care needs (procedure),5411
+0.1016612460319006,"[""94540"", ""94578""]",2,PROCEDURE: Assessment of substance use (procedure) | PROCEDURE: Assessment of health and social care needs (procedure),5220
+0.1000447932693244,"[""16""]",1,CONDITION: Stress (finding),5137
+0.09650028239235009,"[""94538"", ""94540""]",2,PROCEDURE: Depression screening (procedure) | PROCEDURE: Assessment of substance use (procedure),4955
+0.09648080705786122,"[""94537""]",1,PROCEDURE: Assessment of anxiety (procedure),4954
+0.09272206750150934,"[""38103"", ""38105""]",2,MEDICATION: Hydrochlorothiazide 25 MG Oral Tablet | MEDICATION: lisinopril 10 MG Oral Tablet,4761
+0.087833758544803,"[""13"", ""94538""]",2,CONDITION: Full-time employment (finding) | PROCEDURE: Depression screening (procedure),4510
+0.08775585720684753,"[""13"", ""94538"", ""94582""]",3,CONDITION: Full-time employment (finding) | PROCEDURE: Depression screening (procedure) | PROCEDURE: Depression screening using Patient Health Questionnaire Two-Item score (procedure),4506
+0.08775585720684753,"[""13"", ""94582""]",2,CONDITION: Full-time employment (finding) | PROCEDURE: Depression screening using Patient Health Questionnaire Two-Item score (procedure),4506
+0.08623678111671568,"[""94538"", ""94540"", ""94582""]",3,PROCEDURE: Depression screening (procedure) | PROCEDURE: Assessment of substance use (procedure) | PROCEDURE: Depression screening using Patient Health Questionnaire Two-Item score (procedure),4428
+0.08623678111671568,"[""94540"", ""94582""]",2,PROCEDURE: Assessment of substance use (procedure) | PROCEDURE: Depression screening using Patient Health Questionnaire Two-Item score (procedure),4428
+0.08263384423627476,"[""13"", ""94538"", ""94578""]",3,CONDITION: Full-time employment (finding) | PROCEDURE: Depression screening (procedure) | PROCEDURE: Assessment of health and social care needs (procedure),4243
+0.08257541823280815,"[""13"", ""94538"", ""94578"", ""94582""]",4,CONDITION: Full-time employment (finding) | PROCEDURE: Depression screening (procedure) | PROCEDURE: Assessment of health and social care needs (procedure) | PROCEDURE: Depression screening using Patient Health Questionnaire Two-Item score (procedure),4240
+0.08257541823280815,"[""13"", ""94578"", ""94582""]",3,CONDITION: Full-time employment (finding) | PROCEDURE: Assessment of health and social care needs (procedure) | PROCEDURE: Depression screening using Patient Health Questionnaire Two-Item score (procedure),4240
+0.08179640485325336,"[""94538"", ""94540"", ""94578""]",3,PROCEDURE: Depression screening (procedure) | PROCEDURE: Assessment of substance use (procedure) | PROCEDURE: Assessment of health and social care needs (procedure),4200
+0.08177692951876449,"[""94538"", ""94540"", ""94578"", ""94582""]",4,PROCEDURE: Depression screening (procedure) | PROCEDURE: Assessment of substance use (procedure) | PROCEDURE: Assessment of health and social care needs (procedure) | PROCEDURE: Depression screening using Patient Health Questionnaire Two-Item score (procedure),4199
+0.08177692951876449,"[""94540"", ""94578"", ""94582""]",3,PROCEDURE: Assessment of substance use (procedure) | PROCEDURE: Assessment of health and social care needs (procedure) | PROCEDURE: Depression screening using Patient Health Questionnaire Two-Item score (procedure),4199
+0.08167955284632014,"[""94537"", ""94578""]",2,PROCEDURE: Assessment of anxiety (procedure) | PROCEDURE: Assessment of health and social care needs (procedure),4194
+0.07912828402827819,"[""38874""]",1,MEDICATION: insulin human  isophane 70 UNT/ML / Regular Insulin  Human 30 UNT/ML Injectable Suspension [Humulin],4063
+0.07747288059672425,"[""94525"", ""94578""]",2,PROCEDURE: Medication Reconciliation (procedure) | PROCEDURE: Assessment of health and social care needs (procedure),3978
+0.0745321050889049,"[""94537"", ""94538""]",2,PROCEDURE: Assessment of anxiety (procedure) | PROCEDURE: Depression screening (procedure),3827
+0.072272966288196,"[""13"", ""38105""]",2,CONDITION: Full-time employment (finding) | MEDICATION: lisinopril 10 MG Oral Tablet,3711
+0.07028648217033127,"[""38104"", ""38105""]",2,MEDICATION: amLODIPine 2.5 MG Oral Tablet | MEDICATION: lisinopril 10 MG Oral Tablet,3609
+0.06935166611486553,"[""13"", ""94540""]",2,CONDITION: Full-time employment (finding) | PROCEDURE: Assessment of substance use (procedure),3561
+0.06867002940775507,"[""38103"", ""38104""]",2,MEDICATION: Hydrochlorothiazide 25 MG Oral Tablet | MEDICATION: amLODIPine 2.5 MG Oral Tablet,3526
+0.06740413266597854,"[""94537"", ""94538"", ""94582""]",3,PROCEDURE: Assessment of anxiety (procedure) | PROCEDURE: Depression screening (procedure) | PROCEDURE: Depression screening using Patient Health Questionnaire Two-Item score (procedure),3461
+0.06740413266597854,"[""94537"", ""94582""]",2,PROCEDURE: Assessment of anxiety (procedure) | PROCEDURE: Depression screening using Patient Health Questionnaire Two-Item score (procedure),3461
+0.06670302062437923,"[""13"", ""38103""]",2,CONDITION: Full-time employment (finding) | MEDICATION: Hydrochlorothiazide 25 MG Oral Tablet,3425
+0.06602138391726878,"[""94525"", ""94538""]",2,PROCEDURE: Medication Reconciliation (procedure) | PROCEDURE: Depression screening (procedure),3390
+0.06557345122402478,"[""13"", ""94540"", ""94578""]",3,CONDITION: Full-time employment (finding) | PROCEDURE: Assessment of substance use (procedure) | PROCEDURE: Assessment of health and social care needs (procedure),3367
+0.0638790971234931,"[""94537"", ""94538"", ""94578""]",3,PROCEDURE: Assessment of anxiety (procedure) | PROCEDURE: Depression screening (procedure) | PROCEDURE: Assessment of health and social care needs (procedure),3280
+0.06384014645451536,"[""94537"", ""94538"", ""94578"", ""94582""]",4,PROCEDURE: Assessment of anxiety (procedure) | PROCEDURE: Depression screening (procedure) | PROCEDURE: Assessment of health and social care needs (procedure) | PROCEDURE: Depression screening using Patient Health Questionnaire Two-Item score (procedure),3278
+0.06384014645451536,"[""94537"", ""94578"", ""94582""]",3,PROCEDURE: Assessment of anxiety (procedure) | PROCEDURE: Assessment of health and social care needs (procedure) | PROCEDURE: Depression screening using Patient Health Questionnaire Two-Item score (procedure),3278
+0.060198258905096697,"[""94537"", ""94540""]",2,PROCEDURE: Assessment of anxiety (procedure) | PROCEDURE: Assessment of substance use (procedure),3091
+0.05982822754980817,"[""94525"", ""94538"", ""94582""]",3,PROCEDURE: Medication Reconciliation (procedure) | PROCEDURE: Depression screening (procedure) | PROCEDURE: Depression screening using Patient Health Questionnaire Two-Item score (procedure),3072
+0.05982822754980817,"[""94525"", ""94582""]",2,PROCEDURE: Medication Reconciliation (procedure) | PROCEDURE: Depression screening using Patient Health Questionnaire Two-Item score (procedure),3072
+0.05834810212865406,"[""94525"", ""94538"", ""94578""]",3,PROCEDURE: Medication Reconciliation (procedure) | PROCEDURE: Depression screening (procedure) | PROCEDURE: Assessment of health and social care needs (procedure),2996
+0.05827020079069858,"[""94525"", ""94538"", ""94578"", ""94582""]",4,PROCEDURE: Medication Reconciliation (procedure) | PROCEDURE: Depression screening (procedure) | PROCEDURE: Assessment of health and social care needs (procedure) | PROCEDURE: Depression screening using Patient Health Questionnaire Two-Item score (procedure),2992
+0.05827020079069858,"[""94525"", ""94578"", ""94582""]",3,PROCEDURE: Medication Reconciliation (procedure) | PROCEDURE: Assessment of health and social care needs (procedure) | PROCEDURE: Depression screening using Patient Health Questionnaire Two-Item score (procedure),2992
+0.05803649677683214,"[""38631""]",1,MEDICATION: 24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet,2980
+0.05655637135567804,"[""13"", ""94537""]",2,CONDITION: Full-time employment (finding) | PROCEDURE: Assessment of anxiety (procedure),2904
+0.055582604631234545,"[""13"", ""94538"", ""94540""]",3,CONDITION: Full-time employment (finding) | PROCEDURE: Depression screening (procedure) | PROCEDURE: Assessment of substance use (procedure),2854
+0.0555436539622568,"[""13"", ""94538"", ""94540"", ""94582""]",4,CONDITION: Full-time employment (finding) | PROCEDURE: Depression screening (procedure) | PROCEDURE: Assessment of substance use (procedure) | PROCEDURE: Depression screening using Patient Health Questionnaire Two-Item score (procedure),2852
+0.0555436539622568,"[""13"", ""94540"", ""94582""]",3,CONDITION: Full-time employment (finding) | PROCEDURE: Assessment of substance use (procedure) | PROCEDURE: Depression screening using Patient Health Questionnaire Two-Item score (procedure),2852
+0.055270999279412626,"[""13"", ""16""]",2,CONDITION: Full-time employment (finding) | CONDITION: Stress (finding),2838
+0.05478411591719088,"[""13"", ""38104""]",2,CONDITION: Full-time employment (finding) | MEDICATION: amLODIPine 2.5 MG Oral Tablet,2813
+0.053849299861725125,"[""94540"", ""94596""]",2,PROCEDURE: Assessment of substance use (procedure) | PROCEDURE: Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure),2765
+0.053849299861725125,"[""94596""]",1,PROCEDURE: Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure),2765
+0.053518219175414335,"[""94540"", ""94654""]",2,PROCEDURE: Assessment of substance use (procedure) | PROCEDURE: Screening for drug abuse (procedure),2748
+0.053518219175414335,"[""94654""]",1,PROCEDURE: Screening for drug abuse (procedure),2748
+0.05338189183399225,"[""13"", ""94537"", ""94578""]",3,CONDITION: Full-time employment (finding) | PROCEDURE: Assessment of anxiety (procedure) | PROCEDURE: Assessment of health and social care needs (procedure),2741
+0.05291448380625937,"[""94641""]",1,PROCEDURE: Evaluation of uterine fundal height,2717
+0.05291448380625937,"[""94641"", ""94642""]",2,PROCEDURE: Evaluation of uterine fundal height | PROCEDURE: Auscultation of the fetal heart,2717
+0.05291448380625937,"[""94642""]",1,PROCEDURE: Auscultation of the fetal heart,2717
+0.052836582468303896,"[""94525"", ""94540""]",2,PROCEDURE: Medication Reconciliation (procedure) | PROCEDURE: Assessment of substance use (procedure),2713
+0.05260287845443745,"[""13"", ""94538"", ""94540"", ""94578""]",4,CONDITION: Full-time employment (finding) | PROCEDURE: Depression screening (procedure) | PROCEDURE: Assessment of substance use (procedure) | PROCEDURE: Assessment of health and social care needs (procedure),2701
+0.05258340311994859,"[""13"", ""94538"", ""94540"", ""94578"", ""94582""]",5,CONDITION: Full-time employment (finding) | PROCEDURE: Depression screening (procedure) | PROCEDURE: Assessment of substance use (procedure) | PROCEDURE: Assessment of health and social care needs (procedure) | PROCEDURE: Depression screening using Patient Health Questionnaire Two-Item score (procedure),2700
+0.05258340311994859,"[""13"", ""94540"", ""94578"", ""94582""]",4,CONDITION: Full-time employment (finding) | PROCEDURE: Assessment of substance use (procedure) | PROCEDURE: Assessment of health and social care needs (procedure) | PROCEDURE: Depression screening using Patient Health Questionnaire Two-Item score (procedure),2700
+0.05219389643017119,"[""94592""]",1,PROCEDURE: Screening for domestic abuse (procedure),2680
+0.051278555709194304,"[""94540"", ""94578"", ""94596""]",3,PROCEDURE: Assessment of substance use (procedure) | PROCEDURE: Assessment of health and social care needs (procedure) | PROCEDURE: Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure),2633
+0.051278555709194304,"[""94578"", ""94596""]",2,PROCEDURE: Assessment of health and social care needs (procedure) | PROCEDURE: Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure),2633
+0.05125908037470544,"[""38103"", ""38104"", ""38105""]",3,MEDICATION: Hydrochlorothiazide 25 MG Oral Tablet | MEDICATION: amLODIPine 2.5 MG Oral Tablet | MEDICATION: lisinopril 10 MG Oral Tablet,2632
+0.05092799968839465,"[""94537"", ""94540"", ""94578""]",3,PROCEDURE: Assessment of anxiety (procedure) | PROCEDURE: Assessment of substance use (procedure) | PROCEDURE: Assessment of health and social care needs (procedure),2615
+0.05038269032270629,"[""94540"", ""94578"", ""94654""]",3,PROCEDURE: Assessment of substance use (procedure) | PROCEDURE: Assessment of health and social care needs (procedure) | PROCEDURE: Screening for drug abuse (procedure),2587
+0.05038269032270629,"[""94578"", ""94654""]",2,PROCEDURE: Assessment of health and social care needs (procedure) | PROCEDURE: Screening for drug abuse (procedure),2587

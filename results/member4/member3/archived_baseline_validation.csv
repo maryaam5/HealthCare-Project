@@ -1,0 +1,3 @@
+algorithm,itemsets_match,rules_match
+apriori,True,True
+fpgrowth,True,True
